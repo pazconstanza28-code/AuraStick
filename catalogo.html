@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Catálogo</title>
+
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="catalogo.css">
+
+</head>
+
+<body class="catalogo-body">
+
+<div class="navbar">
+
+<div class="nav-left">
+<a href="index.html">Inicio</a>
+<a href="catalogo.html">Catálogo</a>
+</div>
+
+
+<!-- BUSCADOR -->
+
+<div class="search-box">
+<span class="search-icon">🔎</span>
+<input type="text" id="search-input" placeholder="Buscar sticker...">
+</div>
+
+
+<!-- FILTROS MENU -->
+
+<div class="filtro-menu">
+
+<button id="filtro-btn" class="filtro-icon">
+☰
+</button>
+
+<div id="filtro-dropdown" class="filtro-dropdown"></div>
+
+</div>
+
+
+<!-- CARRITO -->
+
+<div class="cart">
+
+<button id="cart-btn">🛒</button>
+
+<div class="cart-dropdown" id="cart">
+
+<p class="cart-info">
+Sacá captura de pantalla y enviámela para hacer tu pedido.
+</p>
+
+<ul id="cart-items"></ul>
+
+</div>
+
+</div>
+
+</div>
+
+
+<section class="catalogo-grid" id="catalogo-grid"></section>
+
+
+<script src="script.js"></script>
+<script src="scriptcatalogo.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,225 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+/* fondo degradado */
+
+body{
+
+height:100vh;
+
+background: linear-gradient(
+180deg,
+#ff4fa3 0%,
+#ff7ab8 30%,
+#ffd1e8 60%,
+#ffffff 100%
+);
+
+background-size:100% 200%;
+
+animation:fondoMovimiento 8s ease-in-out infinite;
+
+overflow:hidden;
+
+}
+
+@keyframes fondoMovimiento{
+
+0%{background-position:0% 0%;}
+50%{background-position:0% 100%;}
+100%{background-position:0% 0%;}
+
+}
+
+
+/* NAVBAR */
+
+.navbar{
+
+position:fixed;
+
+top:20px;
+
+left:50%;
+
+transform:translateX(-50%);
+
+background:white;
+
+padding:12px 25px;
+
+border-radius:30px;
+
+display:flex;
+
+align-items:center;
+
+gap:20px;
+
+box-shadow:0 5px 20px rgba(0,0,0,0.2);
+
+z-index:5000;
+
+}
+
+.nav-left a{
+
+text-decoration:none;
+
+color:black;
+
+font-weight:bold;
+
+margin-right:10px;
+
+}
+
+
+/* CARRITO */
+
+.cart{
+
+position:relative;
+
+}
+
+#cart-btn{
+
+background:none;
+
+border:none;
+
+font-size:22px;
+
+cursor:pointer;
+
+}
+
+
+/* DROPDOWN DEL CARRITO */
+
+.cart-dropdown{
+
+display:none;
+
+position:fixed;
+
+top:80px;
+
+right:40px;
+
+width:240px;
+
+background:white;
+
+padding:12px;
+
+border-radius:12px;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+
+z-index:99999;
+
+}
+
+.cart-info{
+
+font-size:12px;
+
+margin-bottom:10px;
+
+color:gray;
+
+}
+
+
+/* ITEMS DEL CARRITO */
+
+#cart-items{
+
+list-style:none;
+
+display:flex;
+
+flex-direction:column;
+
+gap:8px;
+
+}
+
+.cart-item{
+
+display:flex;
+
+align-items:center;
+
+gap:8px;
+
+font-size:12px;
+
+}
+
+.cart-item img{
+
+width:28px;
+
+height:28px;
+
+object-fit:cover;
+
+border-radius:4px;
+
+}
+
+.cart-cantidad{
+
+font-weight:bold;
+
+color:#ff4fa3;
+
+}
+
+
+/* BOTON CATALOGO INICIO */
+
+.main{
+
+position:absolute;
+
+bottom:100px;
+
+left:50%;
+
+transform:translateX(-50%);
+
+}
+
+.catalogo-btn{
+
+background:#ff4fa3;
+
+color:white;
+
+padding:15px 40px;
+
+border-radius:40px;
+
+text-decoration:none;
+
+font-size:20px;
+
+font-weight:bold;
+
+transition:0.3s;
+
+}
+
+.catalogo-btn:hover{
+
+background:#ff2e93;
+
+}

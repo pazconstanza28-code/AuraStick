@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin</title>
+
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="admin.css">
+
+</head>
+
+<body>
+
+<div class="navbar">
+
+<div class="nav-left">
+
+<a class="nav-btn" href="index.html">Inicio</a>
+<a class="nav-btn" href="catalogo.html">Catálogo</a>
+
+</div>
+
+</div>
+
+
+<!-- LOGIN -->
+
+<div id="login-panel" class="admin-panel">
+
+<h2>Login Admin</h2>
+
+<input type="text" id="user" placeholder="Usuario">
+
+<input type="password" id="pass" placeholder="Contraseña">
+
+<button onclick="login()">Entrar</button>
+
+<p id="login-error"></p>
+
+</div>
+
+
+
+<!-- PANEL ADMIN -->
+
+<div id="admin-panel" class="admin-panel" style="display:none;">
+
+<h2>Subir Sticker</h2>
+
+<input type="file" id="imagen">
+
+<input type="text" id="nombre" placeholder="Nombre del sticker">
+
+
+<select id="tag-select"></select>
+
+
+<button onclick="subirSticker()">Agregar Sticker</button>
+
+
+
+<h2>Agregar nuevo filtro</h2>
+
+<input type="text" id="nuevo-filtro" placeholder="Nombre del filtro">
+
+<button onclick="agregarFiltro()">Agregar Filtro</button>
+<h2>Stickers subidos</h2>
+
+<div id="lista-stickers"></div>
+
+<div id="lista-filtros"></div>
+<script src="admin.js"></script>
+
+</body>
+</html>
