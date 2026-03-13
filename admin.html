@@ -49,30 +49,28 @@
 
 <div id="admin-panel" class="admin-panel" style="display:none;">
 
-<h2>Subir Sticker</h2>
+    <h2>Subir Sticker</h2>
 
-<input type="file" id="imagen">
+    <!-- Cambiado a un campo de texto para ingresar el URL -->
+    <input type="text" id="imagen" placeholder="URL de la imagen">
 
-<input type="text" id="nombre" placeholder="Nombre del sticker">
+    <input type="text" id="nombre" placeholder="Nombre del sticker">
 
+    <select id="tag-select"></select>
 
-<select id="tag-select"></select>
+    <button onclick="subirSticker()">Agregar Sticker</button>
 
+    <h2>Agregar nuevo filtro</h2>
 
-<button onclick="subirSticker()">Agregar Sticker</button>
+    <input type="text" id="nuevo-filtro" placeholder="Nombre del filtro">
+    <button onclick="agregarFiltro()">Agregar Filtro</button>
 
+    <h2>Stickers subidos</h2>
+    <div id="lista-stickers"></div>
+    <div id="lista-filtros"></div>
 
+</div>
 
-<h2>Agregar nuevo filtro</h2>
-
-<input type="text" id="nuevo-filtro" placeholder="Nombre del filtro">
-
-<button onclick="agregarFiltro()">Agregar Filtro</button>
-<h2>Stickers subidos</h2>
-
-<div id="lista-stickers"></div>
-
-<div id="lista-filtros"></div>
 <script src="admin.js"></script>
 
 </body>

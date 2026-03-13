@@ -104,36 +104,25 @@ document.getElementById("login-error").innerText="Login incorrecto"
 
 
 
-function subirSticker(){
+function subirSticker() {
+    const imagen = document.getElementById("imagen").value; // Ahora es un URL
+    const nombre = document.getElementById("nombre").value;
+    const tag = tagSelect.value;
 
-const file=document.getElementById("imagen").files[0]
+    if (!imagen || !nombre) return alert("Completa los campos");
 
-const nombre=document.getElementById("nombre").value
+    // Agregar el nuevo sticker al array de productos
+    productos.push({
+        imagen: imagen, // Usamos el URL directamente
+        nombre: nombre,
+        tag: tag,
+    });
 
-const tag=tagSelect.value
+    // Guardar en localStorage
+    localStorage.setItem("productos", JSON.stringify(productos));
 
-if(!file || !nombre) return alert("Completa los campos")
-
-const reader=new FileReader()
-
-reader.onload=function(e){
-
-productos.push({
-
-imagen:e.target.result,
-nombre:nombre,
-tag:tag
-
-})
-
-localStorage.setItem("productos",JSON.stringify(productos))
-
-alert("Sticker agregado")
-
-}
-
-reader.readAsDataURL(file)
-
+    alert("Sticker agregado");
+    renderStickers();
 }
 
 
